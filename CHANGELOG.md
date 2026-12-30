@@ -1,6 +1,10 @@
 # Changelog
 These are the list of changes to each version that has been released.
 
+## 4.3
+- [x] Updated Fluent UI Icons to v1.1.348
+- [x] Updated Blazicons to v4.1.27
+
 ## 4.2
 - [x] Updated Fluent UI Icons to v1.1.345
 
